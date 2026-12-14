@@ -55,6 +55,7 @@ Ranked using code size and repository count; notebooks and build-file formats ar
 
 **Tools I built because I needed them**
 
+- [ZhuyinType](https://github.com/henry753951/ZhuyinType) — an open-source, offline Zhuyin input method for macOS, Windows, and Linux, with sentence-level conversion and typo correction.
 - [TartUI](https://github.com/henry753951/TartUI) — a **SwiftUI** interface for managing Tart images and virtual machines on macOS.
 - [k8s-mig-manager](https://github.com/henry753951/k8s-mig-manager) — a **Bun / TypeScript / Ink** CLI for NVIDIA MIG profiles on Kubernetes nodes.
 - [Snip](https://github.com/henry753951/snip) — a **SwiftUI / yt-dlp / FFmpeg** app for downloading and clipping video.
